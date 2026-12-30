@@ -69,7 +69,7 @@ Prusa純正ファームウェア 9.2.0 をベースに、漢字・ひらがな�
 ## Downloads / ダウンロード
 
 Firmware files are attached to the [releases](https://github.com/janrod/Prusa-Firmware-Buddy-JP-Edition/releases) of this
-repository, for example `COREONE_9.2.0-jp.1.bbf`. Pick the file for your printer; `SHA256SUMS.txt`
+repository, for example `COREONE_9.2.0-jp.2.bbf`. Pick the file for your printer; `SHA256SUMS.txt`
 lists the checksums.
 
 | Printer / プリンタ | File / ファイル |
@@ -113,13 +113,19 @@ MINI では Prusa の公式ファームウェア (カタカナ表示) をその�
    It is near the end of the list, after Polski.
 
 To go back, flash an official firmware from [prusa3d.com](https://www.prusa3d.com/drivers/) the same way.
-The version shown on the printer ends with `-jp.N`, for example `9.2.0-jp.1`.
+The version shown on the printer ends with `-jp.N`, for example `9.2.0-jp.2`.
 
 ## Status / 状況
 
 - The 6.10.1 based releases were tested in the MINI404 simulator on the MK4 and reported working on a real
-  CORE One INDX. The 8.0.x and 9.x based builds compile and pass the unit tests, but have not run on real hardware
-  yet - reports welcome.
+  CORE One INDX. The 9.2.0 based releases were tested in the simulator on the MK4 and MK3.5. The 8.0.x and 9.x
+  based builds have not been confirmed on real hardware yet - reports welcome.
+- **Printing data.** Up to 9.2.0-jp.1, JP Edition releases sent metrics, including the printer's MAC address and
+  the names of printed files, unencrypted to a Prusa server by default, and showed a *Development* menu. From
+  9.2.0-jp.2 on both are off, as in Prusa's official firmware. Metrics are sent only if you enter a server and
+  turn them on yourself.
+  9.2.0-jp.1 までの JP Edition は、初期設定で MAC アドレスや印刷ファイル名などのメトリクスを暗号化せずに Prusa の
+  サーバへ送信し、「Development」メニューも表示していました。9.2.0-jp.2 以降は、公式版と同じくどちらも無効です。
 - The translation was drafted with AI assistance against a shared glossary and checked automatically
   (format strings, line structure, character set, width). Thanks to Mataro ([@mataro37](https://x.com/mataro37))
   for proofreading it on a CORE One INDX; a full review by native speakers is still welcome.
